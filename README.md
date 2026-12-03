@@ -4,12 +4,6 @@
   <i>Student & CLI builder, Indonesia</i>
 </p>
 
-<p align="center">
-  <a href="https://zolaportfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-zolaportfolio.vercel.app-black?style=flat-square"></a>
-  <a href="https://instagram.com/zola.mau"><img alt="Instagram" src="https://img.shields.io/badge/instagram-@zola.mau-black?style=flat-square&logo=instagram"></a>
-  <a href="https://www.tiktok.com/@zolmau_"><img alt="TikTok" src="https://img.shields.io/badge/tiktok-@zolmau__-black?style=flat-square&logo=tiktok"></a>
-</p>
-
 ---
 
 ## Proyek / Projects
