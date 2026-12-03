@@ -32,7 +32,3 @@ Aku terbuka untuk proyek kecil, eksperimen web, atau sekadar bertukar ide.
 *I'm open to small projects, web experiments, or just exchanging ideas.*
 
 ---
-
-<p align="center">
-  <i>Dibuat dengan rasa penasaran dan sedikit bintang · Built with curiosity and a few stars</i>
-</p>
