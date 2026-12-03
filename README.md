@@ -39,12 +39,10 @@ Aku Zola Maulana, pelajar SMP di Semarang. Waktu luang aku pakai untuk mengedit 
 Sekarang aku sedang memperdalam POSIX shell, Linux desktop, dan web.
 *Right now I'm going deeper into POSIX shell, the Linux desktop, and the web.*
 
-## GitHub
+## Kolaborasi / Collaboration
 
-<p align="center">
-  <img height="150" alt="Statistik GitHub Zola" src="https://github-readme-stats.vercel.app/api?username=Zoltraak57&show_icons=true&hide_border=true&theme=transparent">
-  <img height="150" alt="Bahasa yang paling sering dipakai" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zoltraak57&layout=compact&hide_border=true&theme=transparent">
-</p>
+Aku terbuka untuk proyek kecil, eksperimen web, atau sekadar bertukar ide.
+*I'm open to small projects, web experiments, or just exchanging ideas.*
 
 ---
 
