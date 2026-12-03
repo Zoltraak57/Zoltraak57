@@ -1,4 +1,3 @@
-<h1 align="center">Zola Maulana</h1>
 
 <p align="center">
   Pelajar & pembuat CLI dari Indonesia<br>
