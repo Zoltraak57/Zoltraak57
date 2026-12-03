@@ -1,8 +1,8 @@
 <h1 align="center">Zola Maulana</h1>
 
 <p align="center">
-  Pelajar & pembuat CLI dari Semarang, Indonesia<br>
-  <i>Student & CLI builder from Semarang, Indonesia</i>
+  Pelajar & pembuat CLI dari Indonesia<br>
+  <i>Student & CLI builder, Indonesia</i>
 </p>
 
 <p align="center">
@@ -12,12 +12,6 @@
 </p>
 
 ---
-
-## Tentang / About
-
-Aku Zola Maulana, pelajar SMP di Semarang. Waktu luang aku pakai untuk mengedit video, merangkai ide jadi web, dan membuat alat kecil untuk terminal. Aku paling senang belajar sambil langsung mencoba — termasuk saat hasilnya error dan harus diulang dari awal.
-
-*I'm Zola Maulana, a middle school student in Semarang. In my free time I edit videos, turn ideas into small websites, and build little terminal tools. I learn best by trying things directly — including the errors that force me to start over.*
 
 ## Proyek / Projects
 
