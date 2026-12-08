@@ -18,18 +18,6 @@
 - **[waybar-zoltrak](https://github.com/Zoltraak57/waybar-zoltrak)** — Konfigurasi Waybar dengan integrasi cava untuk Hyprland. *Waybar configuration with cava integration for Hyprland.*
 - **[fastfetch-theme](https://github.com/Zoltraak57/fastfetch-theme)** — Tema fastfetch terinspirasi Yozakura-san Chi no Daisakusen. *A fastfetch theme inspired by Yozakura-san Chi no Daisakusen.*
 
-## Stack
-
-<p>
-  <img alt="Shell" src="https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnu-bash&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-121011?style=flat-square&logo=javascript">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-121011?style=flat-square&logo=linux&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-121011?style=flat-square&logo=git">
-</p>
-
-Sekarang aku sedang memperdalam POSIX shell, Linux desktop, dan web.
-*Right now I'm going deeper into POSIX shell, the Linux desktop, and the web.*
-
 ## Kolaborasi / Collaboration
 
 Aku terbuka untuk proyek kecil, eksperimen web, atau sekadar bertukar ide.
