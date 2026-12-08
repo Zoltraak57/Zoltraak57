@@ -1,3 +1,6 @@
+<p align="center">
+<img width="498" height="498" alt="stark-goes-fishing-looking-sad" src="https://github.com/user-attachments/assets/a4037340-d8be-42e1-b82d-27566a81a81a" />
+
 
 <p align="center">
   Pelajar & pembuat CLI dari Indonesia<br>
