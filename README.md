@@ -12,9 +12,8 @@
 
 ## Proyek / Projects
 
-- **[ani-id-cli](https://github.com/Zoltraak57/ani-id-cli)** — CLI anime subtitle Indonesia untuk terminal, plus v2 dengan sumber nimegami.id. *POSIX sh CLI for Indonesian-subtitled anime, with a second source in v2.*
+- **[ani-id-cli](https://github.com/Zoltraak57/ani-id-cli)** — CLI anime subtitle Indonesia untuk terminal.*
 - **[lk21-cli](https://github.com/Zoltraak57/lk21-cli)** — Cari, jelajahi, dan tonton film/series dari lk21.de lewat terminal dengan mpv atau VLC. *Search, browse, and stream movies and series from lk21.de in the terminal with mpv or VLC.*
-- **[Metronux](https://github.com/Zoltraak57/MetroNux)** — Pemutar musik streaming untuk Linux dengan tema Material You dan opsi Glassmorphism. *Linux music streaming player with Material You themes and a glassmorphism option.*
 - **[waybar-zoltrak](https://github.com/Zoltraak57/waybar-zoltrak)** — Konfigurasi Waybar dengan integrasi cava untuk Hyprland. *Waybar configuration with cava integration for Hyprland.*
 - **[fastfetch-theme](https://github.com/Zoltraak57/fastfetch-theme)** — Tema fastfetch terinspirasi Yozakura-san Chi no Daisakusen. *A fastfetch theme inspired by Yozakura-san Chi no Daisakusen.*
 
