@@ -4,8 +4,8 @@
 
 
 <p align="center">
-  Pelajar & pembuat CLI dari Indonesia<br>
-  <i>Student & CLI builder, Indonesia</i>
+  Pelajar dari Indonesia<br>
+  <i>Student From Indonesia</i>
 </p>
 
 ---
@@ -16,6 +16,7 @@
 - **[lk21-cli](https://github.com/Zoltraak57/lk21-cli)** — Cari, jelajahi, dan tonton film/series dari lk21.de lewat terminal dengan mpv atau VLC. *Search, browse, and stream movies and series from lk21.de in the terminal with mpv or VLC.*
 - **[waybar-zoltrak](https://github.com/Zoltraak57/waybar-zoltrak)** — Konfigurasi Waybar dengan integrasi cava untuk Hyprland. *Waybar configuration with cava integration for Hyprland.*
 - **[fastfetch-theme](https://github.com/Zoltraak57/fastfetch-theme)** — Tema fastfetch terinspirasi Yozakura-san Chi no Daisakusen. *A fastfetch theme inspired by Yozakura-san Chi no Daisakusen.*
+-  **[McRae Linux](https://github.com/Zoltraak57/McRae05-XBE-linux)** — Port Colin McRae untuk linux.  *A Port Colin McRae for linux.
 
 ## Kolaborasi / Collaboration
 
