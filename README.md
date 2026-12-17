@@ -30,3 +30,11 @@
   *A fastfetch theme inspired by Yozakura-san Chi no Daisakusen.*
 - **[McRae05-XBE-linux](https://github.com/Zoltraak57/McRae05-XBE-linux)**: port Colin McRae untuk Linux.
   *A Colin McRae port for Linux.*
+
+---
+
+## Bahasa & alat / Languages & tools
+
+- **Bahasa / Languages:** POSIX shell (`sh`), C, C++, Python, CSS
+- **Build & konfigurasi / Build & config:** CMake, Makefile, JSONC
+- **Alat / Tools:** `curl`, `fzf`/`dmenu`/`rofi`, `mpv`/VLC, `yt-dlp`, `ffmpeg`, Hyprland, Waybar, cava, fastfetch
