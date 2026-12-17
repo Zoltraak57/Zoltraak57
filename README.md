@@ -30,10 +30,3 @@
   *A fastfetch theme inspired by Yozakura-san Chi no Daisakusen.*
 - **[McRae05-XBE-linux](https://github.com/Zoltraak57/McRae05-XBE-linux)**: port Colin McRae untuk Linux.
   *A Colin McRae port for Linux.*
-
-### Tahap awal
-
-- **[ani-id-gui](https://github.com/Zoltraak57/ani-id-gui)**: rencana antarmuka grafis untuk `ani-id-cli`. Belum ada isinya.
-  *Planned graphical interface for ani-id-cli. Nothing in it yet.*
-
-Fork: [pvz-native-c-linux](https://github.com/Zoltraak57/pvz-native-c-linux), launcher Plants vs. Zombies GOTY untuk Linux dalam C.
