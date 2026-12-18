@@ -21,6 +21,10 @@
   <i>Student from Indonesia. I build terminal tools for watching anime and films, tweak my Linux desktop, and occasionally port old games.</i>
 </p>
 
+<p align="center">
+  <img src="assets/stats.svg" alt="Statistik GitHub Zoltraak57: bintang, repositori, pengikut, kontribusi, dan bahasa / GitHub stats: stars, repositories, followers, contributions, and languages" width="860">
+</p>
+
 ---
 
 ## Proyek / Projects
