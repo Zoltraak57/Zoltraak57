@@ -27,31 +27,31 @@
 
 ### Alat terminal
 
-- **[nonton-cli](https://github.com/Zoltraak57/nonton-cli)** <a href="https://github.com/Zoltraak57/nonton-cli"><img src="https://img.shields.io/badge/Code-POSIX%20sh-blue.svg" alt="POSIX sh"></a> <a href="https://github.com/Zoltraak57/nonton-cli/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT"></a>
+- **[nonton-cli](https://github.com/Zoltraak57/nonton-cli)**
   - Satu menu terminal untuk anime dan film/series. Pilih sumbernya, lalu cari lewat `ani-id-cli` atau `lk21-cli`. Tersedia dalam bahasa Indonesia dan Inggris.
   - *One terminal menu for anime and film/series: pick a source, then search with ani-id-cli or lk21-cli. Bilingual.*
-- **[ani-id-cli](https://github.com/Zoltraak57/ani-id-cli)** <a href="https://github.com/Zoltraak57/ani-id-cli"><img src="https://img.shields.io/badge/Code-POSIX%20sh-blue.svg" alt="POSIX sh"></a> <a href="https://github.com/Zoltraak57/ani-id-cli/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT"></a>
+- **[ani-id-cli](https://github.com/Zoltraak57/ani-id-cli)**
   - Cari, streaming, dan unduh anime subtitle Indonesia dari terminal. Sumber default-nya mirainime.com, dan sumber v1 sampai v4 masih ada.
   - *Search, stream, and download Indonesian-subtitled anime from the terminal. Defaults to mirainime.com; sources v1 to v4 are still included.*
-- **[lk21-cli](https://github.com/Zoltraak57/lk21-cli)** <a href="https://github.com/Zoltraak57/lk21-cli"><img src="https://img.shields.io/badge/Code-POSIX%20sh-blue.svg" alt="POSIX sh"></a> <a href="https://github.com/Zoltraak57/lk21-cli/blob/master/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT"></a>
+- **[lk21-cli](https://github.com/Zoltraak57/lk21-cli)**
   - Cari, jelajahi, dan tonton film atau series dari lk21.de di terminal, diputar dengan mpv atau VLC.
   - *Search, browse, and stream movies and series from lk21.de in the terminal, played with mpv or VLC.*
-- **[walldown](https://github.com/Zoltraak57/walldown)** <a href="https://github.com/Zoltraak57/walldown"><img src="https://img.shields.io/badge/Code-POSIX%20sh-blue.svg" alt="POSIX sh"></a> <a href="https://github.com/Zoltraak57/walldown/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPLv3"></a>
+- **[walldown](https://github.com/Zoltraak57/walldown)**
   - Cari, pratinjau, dan unduh wallpaper dari wallhaven.cc langsung di terminal dengan `fzf` dan `chafa`.
   - *Search, preview, and download wallpapers from wallhaven.cc in the terminal with fzf and chafa.*
 
 ### Desktop Linux
 
-- **[waybar-zoltrak](https://github.com/Zoltraak57/waybar-zoltrak)** <a href="https://github.com/Zoltraak57/waybar-zoltrak"><img src="https://img.shields.io/badge/Config-Waybar%20%2B%20cava-blue.svg" alt="Waybar + cava"></a>
+- **[waybar-zoltrak](https://github.com/Zoltraak57/waybar-zoltrak)**
   - Konfigurasi Waybar dengan integrasi cava untuk Hyprland.
   - *Waybar configuration with cava integration for Hyprland.*
-- **[fastfetch-theme](https://github.com/Zoltraak57/fastfetch-theme)** <a href="https://github.com/Zoltraak57/fastfetch-theme"><img src="https://img.shields.io/badge/Theme-fastfetch-blue.svg" alt="fastfetch theme"></a>
+- **[fastfetch-theme](https://github.com/Zoltraak57/fastfetch-theme)**
   - Tema fastfetch yang terinspirasi Yozakura-san Chi no Daisakusen.
   - *A fastfetch theme inspired by Yozakura-san Chi no Daisakusen.*
 
 ### Game
 
-- **[McRae05-XBE-linux](https://github.com/Zoltraak57/McRae05-XBE-linux)** <a href="https://github.com/Zoltraak57/McRae05-XBE-linux"><img src="https://img.shields.io/badge/Code-C%2B%2B-blue.svg" alt="C++"></a> <a href="https://github.com/Zoltraak57/McRae05-XBE-linux/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPLv3"></a>
+- **[McRae05-XBE-linux](https://github.com/Zoltraak57/McRae05-XBE-linux)**
   - Port Colin McRae untuk Linux.
   - *A Colin McRae port for Linux.*
 
