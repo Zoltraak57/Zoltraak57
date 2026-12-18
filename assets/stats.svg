@@ -35,22 +35,22 @@
   <text x="42" y="190" class="section">LANGUAGES</text>
   <text x="42" y="227" class="lang">C++</text>
   <rect x="184" y="216" width="600" height="12" rx="6" fill="#232326"/>
-  <rect x="184" y="216" width="461.6" height="12" rx="6" fill="#f4f4f5"/>
+  <rect x="184" y="216" width="461.6" height="12" rx="6" fill="#ff453a"/>
   <text x="842" y="227" text-anchor="end" class="percent">77%</text>
   <text x="42" y="269" class="lang">Shell</text>
   <rect x="184" y="258" width="600" height="12" rx="6" fill="#232326"/>
-  <rect x="184" y="258" width="108.6" height="12" rx="6" fill="#f4f4f5"/>
+  <rect x="184" y="258" width="108.6" height="12" rx="6" fill="#ff453a"/>
   <text x="842" y="269" text-anchor="end" class="percent">18%</text>
   <text x="42" y="311" class="lang">Python</text>
   <rect x="184" y="300" width="600" height="12" rx="6" fill="#232326"/>
-  <rect x="184" y="300" width="20.9" height="12" rx="6" fill="#f4f4f5"/>
+  <rect x="184" y="300" width="20.9" height="12" rx="6" fill="#ff453a"/>
   <text x="842" y="311" text-anchor="end" class="percent">3%</text>
   <text x="42" y="353" class="lang">CMake</text>
   <rect x="184" y="342" width="600" height="12" rx="6" fill="#232326"/>
-  <rect x="184" y="342" width="4.6" height="12" rx="6" fill="#f4f4f5"/>
+  <rect x="184" y="342" width="4.6" height="12" rx="6" fill="#ff453a"/>
   <text x="842" y="353" text-anchor="end" class="percent">1%</text>
   <text x="42" y="395" class="lang">Batchfile</text>
   <rect x="184" y="384" width="600" height="12" rx="6" fill="#232326"/>
-  <rect x="184" y="384" width="4.3" height="12" rx="6" fill="#f4f4f5"/>
+  <rect x="184" y="384" width="4.3" height="12" rx="6" fill="#ff453a"/>
   <text x="842" y="395" text-anchor="end" class="percent">1%</text>
 </svg>

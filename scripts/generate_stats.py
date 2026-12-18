@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the monochrome GitHub statistics panel for the profile README."""
+"""Generate the black-and-red GitHub statistics panel for the profile README."""
 
 from __future__ import annotations
 
@@ -182,7 +182,7 @@ def render_svg(login: str, stats: dict, languages: list[tuple[str, int]]) -> str
             [
                 f'  <text x="42" y="{center_y + 5}" class="lang">{esc(name)}</text>',
                 f'  <rect x="{bar_x}" y="{center_y - 6}" width="{bar_width}" height="12" rx="6" fill="#232326"/>',
-                f'  <rect x="{bar_x}" y="{center_y - 6}" width="{fill_width:.1f}" height="12" rx="6" fill="#f4f4f5"/>',
+                f'  <rect x="{bar_x}" y="{center_y - 6}" width="{fill_width:.1f}" height="12" rx="6" fill="#ff453a"/>',
                 f'  <text x="842" y="{center_y + 5}" text-anchor="end" class="percent">{percent}%</text>',
             ]
         )
