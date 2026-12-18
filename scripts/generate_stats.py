@@ -15,7 +15,7 @@ from pathlib import Path
 
 API_URL = "https://api.github.com/graphql"
 ROOT = Path(__file__).resolve().parent.parent
-OUTPUT = ROOT / "assets" / "stats.svg"
+OUTPUT = ROOT / "assets" / "stats-card.svg"
 MAX_LANGUAGES = 5
 
 USER_QUERY = """

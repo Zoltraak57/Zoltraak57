@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Statistik GitHub Zoltraak57: bintang, repositori, pengikut, kontribusi, dan bahasa / GitHub stats: stars, repositories, followers, contributions, and languages" width="860">
+  <img src="assets/stats-card.svg" alt="Statistik GitHub Zoltraak57: bintang, repositori, pengikut, kontribusi, dan bahasa / GitHub stats: stars, repositories, followers, contributions, and languages" width="860">
 </p>
 
 ---
