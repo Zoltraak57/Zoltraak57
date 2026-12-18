@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the black-and-red GitHub statistics panel for the profile README."""
+"""Generate the red GitHub statistics panel for the profile README."""
 
 from __future__ import annotations
 
@@ -143,13 +143,13 @@ def render_svg(login: str, stats: dict, languages: list[tuple[str, int]]) -> str
         "  <style>",
         '    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }',
         "    .number { font-size: 42px; font-weight: 700; fill: #ffffff; letter-spacing: -1.5px; font-variant-numeric: tabular-nums; }",
-        "    .caption { font-size: 11px; font-weight: 600; fill: #9ca3af; letter-spacing: 2.5px; }",
-        "    .section { font-size: 11px; font-weight: 600; fill: #9ca3af; letter-spacing: 2.2px; }",
-        "    .lang { font-size: 14px; font-weight: 500; fill: #f4f4f5; }",
-        "    .percent { font-size: 13px; font-weight: 500; fill: #9ca3af; }",
-        "    .icon { fill: #9ca3af; }",
+        "    .caption { font-size: 11px; font-weight: 600; fill: #fecaca; letter-spacing: 2.5px; }",
+        "    .section { font-size: 11px; font-weight: 600; fill: #fecaca; letter-spacing: 2.2px; }",
+        "    .lang { font-size: 14px; font-weight: 500; fill: #ffffff; }",
+        "    .percent { font-size: 13px; font-weight: 500; fill: #fecaca; }",
+        "    .icon { fill: #fecaca; }",
         "  </style>",
-        f'  <rect x="1" y="1" width="878" height="{height - 2}" rx="18" fill="#0a0a0a" stroke="#27272a" stroke-width="1.5"/>',
+        f'  <rect x="1" y="1" width="878" height="{height - 2}" rx="18" fill="#991b1b" stroke="#b91c1c" stroke-width="1.5"/>',
     ]
 
     for (icon, value, caption), center in zip(stat_items, centers):
@@ -165,7 +165,7 @@ def render_svg(login: str, stats: dict, languages: list[tuple[str, int]]) -> str
 
     lines.extend(
         [
-            '  <line x1="40" y1="160" x2="840" y2="160" stroke="#27272a" stroke-width="1"/>',
+            '  <line x1="40" y1="160" x2="840" y2="160" stroke="#7f1d1d" stroke-width="1"/>',
             '  <text x="42" y="190" class="section">LANGUAGES</text>',
         ]
     )
@@ -181,8 +181,8 @@ def render_svg(login: str, stats: dict, languages: list[tuple[str, int]]) -> str
         lines.extend(
             [
                 f'  <text x="42" y="{center_y + 5}" class="lang">{esc(name)}</text>',
-                f'  <rect x="{bar_x}" y="{center_y - 6}" width="{bar_width}" height="12" rx="6" fill="#232326"/>',
-                f'  <rect x="{bar_x}" y="{center_y - 6}" width="{fill_width:.1f}" height="12" rx="6" fill="#ff453a"/>',
+                f'  <rect x="{bar_x}" y="{center_y - 6}" width="{bar_width}" height="12" rx="6" fill="#5f1010"/>',
+                f'  <rect x="{bar_x}" y="{center_y - 6}" width="{fill_width:.1f}" height="12" rx="6" fill="#ffffff"/>',
                 f'  <text x="842" y="{center_y + 5}" text-anchor="end" class="percent">{percent}%</text>',
             ]
         )
