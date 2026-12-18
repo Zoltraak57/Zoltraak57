@@ -45,9 +45,9 @@
 - **[waybar-zoltrak](https://github.com/Zoltraak57/waybar-zoltrak)**
   - Konfigurasi Waybar dengan integrasi cava untuk Hyprland.
   - *Waybar configuration with cava integration for Hyprland.*
-- **[fastfetch-theme](https://github.com/Zoltraak57/fastfetch-theme)**
-  - Tema fastfetch yang terinspirasi Yozakura-san Chi no Daisakusen.
-  - *A fastfetch theme inspired by Yozakura-san Chi no Daisakusen.*
+- **[fastfetch-collection](https://github.com/Zoltraak57/fastfetch-collection)**
+  - Koleksi tema fastfetch: tema monokrom berbingkai dan tema lama Yozakura.
+  - *A collection of fastfetch themes: monochrome framed theme and legacy Yozakura theme.*
 
 ### Game
 
