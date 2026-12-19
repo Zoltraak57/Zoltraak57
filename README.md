@@ -8,6 +8,7 @@
   <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/badge/Focus-Terminal%20%26%20Linux-blue.svg" alt="Focus"></a>
   <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/Code-POSIX%20sh%20%7C%20C%20%7C%20C%2B%2B-blue.svg" alt="Code"></a>
   <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
+  <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black" />
 </p>
 
 <p align="center">
