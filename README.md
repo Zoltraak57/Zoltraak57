@@ -37,8 +37,8 @@
   - Satu menu terminal untuk anime dan film/series. Pilih sumbernya, lalu cari lewat `ani-id-cli` atau `lk21-cli`. Tersedia dalam bahasa Indonesia dan Inggris.
   - *One terminal menu for anime and film/series: pick a source, then search with ani-id-cli or lk21-cli. Bilingual.*
 - **[ani-id-cli](https://github.com/Zoltraak57/ani-id-cli)**
-  - Cari, streaming, dan unduh anime subtitle Indonesia dari terminal. Sumber default-nya mirainime.com, dan sumber v1 sampai v4 masih ada.
-  - *Search, stream, and download Indonesian-subtitled anime from the terminal. Defaults to mirainime.com; sources v1 to v4 are still included.*
+  - Cari, streaming, dan unduh anime subtitle Indonesia dari terminal. Sumber default-nya otakudesu.show, dan sumber v1 sampai v4 masih ada.
+  - *Search, stream, and download Indonesian-subtitled anime from the terminal. Defaults to otakudesu.show; sources v1 to v4 are still included.*
 - **[lk21-cli](https://github.com/Zoltraak57/lk21-cli)**
   - Cari, jelajahi, dan tonton film atau series dari lk21.de di terminal, diputar dengan mpv atau VLC.
   - *Search, browse, and stream movies and series from lk21.de in the terminal, played with mpv or VLC.*
@@ -54,12 +54,18 @@
 - **[fastfetch-collection](https://github.com/Zoltraak57/fastfetch-collection)**
   - Koleksi tema fastfetch: tema monokrom berbingkai dan tema lama Yozakura.
   - *A collection of fastfetch themes: monochrome framed theme and legacy Yozakura theme.*
+- **[WaveShell](https://github.com/Zoltraak57/WaveShell)**
+  - Visualizer audio untuk Quickshell di Wayland: waveform/spectrum di tepi layar, ditenagai `cava`, dengan tiga preset dan integrasi Matugen.
+  - *Audio visualizer widget for Quickshell on Wayland: a reactive waveform/spectrum along the screen edge, driven by `cava`, with three presets and Matugen integration.*
 
 ### Game
 
 - **[McRae05-XBE-linux](https://github.com/Zoltraak57/McRae05-XBE-linux)**
   - Port Colin McRae untuk Linux.
   - *A Colin McRae port for Linux.*
+- **[pvz-native-c-linux](https://github.com/Zoltraak57/pvz-native-c-linux)**
+  - Launcher native untuk Plants vs. Zombies GOTY: membaca ISO/folder/ZIP milikmu, menyiapkan aset, lalu menjalankannya di Linux tanpa Wine, emulator, atau root.
+  - *Native launcher for Plants vs. Zombies GOTY: reads your own ISO/folder/ZIP, prepares assets, and runs the game on Linux without Wine, an emulator, or root.*
 
 ---
 
