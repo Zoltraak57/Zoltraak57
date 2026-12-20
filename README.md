@@ -63,10 +63,6 @@
 - **[McRae05-XBE-linux](https://github.com/Zoltraak57/McRae05-XBE-linux)**
   - Port Colin McRae untuk Linux.
   - *A Colin McRae port for Linux.*
-- **[pvz-native-c-linux](https://github.com/Zoltraak57/pvz-native-c-linux)**
-  - Launcher native untuk Plants vs. Zombies GOTY: membaca ISO/folder/ZIP milikmu, menyiapkan aset, lalu menjalankannya di Linux tanpa Wine, emulator, atau root.
-  - *Native launcher for Plants vs. Zombies GOTY: reads your own ISO/folder/ZIP, prepares assets, and runs the game on Linux without Wine, an emulator, or root.*
-
 ---
 
 ## Bahasa & alat / Languages & tools
