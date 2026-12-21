@@ -72,6 +72,7 @@
   <img src="https://img.shields.io/badge/C-blue?logo=c&logoColor=white" alt="C">
   <img src="https://img.shields.io/badge/C%2B%2B-blue?logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Python-blue?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/QML-blue?logo=qt&logoColor=white" alt="QML">
   <img src="https://img.shields.io/badge/CSS-blue?logo=css3&logoColor=white" alt="CSS">
 </p>
 
