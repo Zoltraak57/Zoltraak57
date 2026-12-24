@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="422" viewBox="0 0 880 422" role="img" aria-labelledby="stats-title stats-desc">
   <title id="stats-title">GitHub statistics for Zoltraak57</title>
-  <desc id="stats-desc">Zoltraak57 GitHub statistics: 9 stars, 10 repositories, 0 followers, 253 contributions in the last year. Top languages: C++ 75%, Shell 19%, Python 3%, QML 2%, CMake 1%.</desc>
+  <desc id="stats-desc">Zoltraak57 GitHub statistics: 11 stars, 11 repositories, 0 followers, 273 contributions in the last year. Top languages: C++ 88%, Shell 8%, Python 2%, Java 1%, QML 1%.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
     .number { font-size: 42px; font-weight: 700; fill: #ffffff; letter-spacing: -1.5px; font-variant-numeric: tabular-nums; }
@@ -14,12 +14,12 @@
   <g transform="translate(98 42) scale(1.5)" class="icon" aria-hidden="true">
     <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
   </g>
-  <text x="110" y="108" text-anchor="middle" class="number">9</text>
+  <text x="110" y="108" text-anchor="middle" class="number">11</text>
   <text x="110" y="134" text-anchor="middle" class="caption">STARS</text>
   <g transform="translate(318 42) scale(1.5)" class="icon" aria-hidden="true">
     <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
   </g>
-  <text x="330" y="108" text-anchor="middle" class="number">10</text>
+  <text x="330" y="108" text-anchor="middle" class="number">11</text>
   <text x="330" y="134" text-anchor="middle" class="caption">REPOS</text>
   <g transform="translate(538 42) scale(1.5)" class="icon" aria-hidden="true">
     <path d="M5.5 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM2 12.25A2.25 2.25 0 0 1 4.25 10h2.5A2.25 2.25 0 0 1 9 12.25v.5a.75.75 0 0 1-1.5 0v-.5a.75.75 0 0 0-.75-.75h-2.5a.75.75 0 0 0-.75.75v.5a.75.75 0 0 1-1.5 0v-.5Zm8.5-9a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-1.75 8.25A2.25 2.25 0 0 1 11 9.25h1.25A2.25 2.25 0 0 1 14.5 11.5v.25a.75.75 0 0 1-1.5 0v-.25a.75.75 0 0 0-.75-.75H11a.75.75 0 0 0-.75.75v.25a.75.75 0 0 1-1.5 0v-.25Z"/>
@@ -29,28 +29,28 @@
   <g transform="translate(758 42) scale(1.5)" class="icon" aria-hidden="true">
     <path d="M9.504.43a.75.75 0 0 1 .55.75v3.07h2.446a.75.75 0 0 1 .56 1.25l-7.5 8.5a.75.75 0 0 1-1.31-.5V9.75H2.25a.75.75 0 0 1-.56-1.25l7.5-8.5a.75.75 0 0 1 .314-.204Z"/>
   </g>
-  <text x="770" y="108" text-anchor="middle" class="number">253</text>
+  <text x="770" y="108" text-anchor="middle" class="number">273</text>
   <text x="770" y="134" text-anchor="middle" class="caption">CONTRIBUTIONS</text>
   <line x1="40" y1="160" x2="840" y2="160" stroke="#7f1d1d" stroke-width="1"/>
   <text x="42" y="190" class="section">LANGUAGES</text>
   <text x="42" y="227" class="lang">C++</text>
   <rect x="184" y="216" width="600" height="12" rx="6" fill="#5f1010"/>
-  <rect x="184" y="216" width="447.4" height="12" rx="6" fill="#ffffff"/>
-  <text x="842" y="227" text-anchor="end" class="percent">75%</text>
+  <rect x="184" y="216" width="528.1" height="12" rx="6" fill="#ffffff"/>
+  <text x="842" y="227" text-anchor="end" class="percent">88%</text>
   <text x="42" y="269" class="lang">Shell</text>
   <rect x="184" y="258" width="600" height="12" rx="6" fill="#5f1010"/>
-  <rect x="184" y="258" width="113.9" height="12" rx="6" fill="#ffffff"/>
-  <text x="842" y="269" text-anchor="end" class="percent">19%</text>
+  <rect x="184" y="258" width="47.4" height="12" rx="6" fill="#ffffff"/>
+  <text x="842" y="269" text-anchor="end" class="percent">8%</text>
   <text x="42" y="311" class="lang">Python</text>
   <rect x="184" y="300" width="600" height="12" rx="6" fill="#5f1010"/>
-  <rect x="184" y="300" width="20.2" height="12" rx="6" fill="#ffffff"/>
-  <text x="842" y="311" text-anchor="end" class="percent">3%</text>
-  <text x="42" y="353" class="lang">QML</text>
+  <rect x="184" y="300" width="12.8" height="12" rx="6" fill="#ffffff"/>
+  <text x="842" y="311" text-anchor="end" class="percent">2%</text>
+  <text x="42" y="353" class="lang">Java</text>
   <rect x="184" y="342" width="600" height="12" rx="6" fill="#5f1010"/>
-  <rect x="184" y="342" width="14.0" height="12" rx="6" fill="#ffffff"/>
-  <text x="842" y="353" text-anchor="end" class="percent">2%</text>
-  <text x="42" y="395" class="lang">CMake</text>
+  <rect x="184" y="342" width="6.3" height="12" rx="6" fill="#ffffff"/>
+  <text x="842" y="353" text-anchor="end" class="percent">1%</text>
+  <text x="42" y="395" class="lang">QML</text>
   <rect x="184" y="384" width="600" height="12" rx="6" fill="#5f1010"/>
-  <rect x="184" y="384" width="4.5" height="12" rx="6" fill="#ffffff"/>
+  <rect x="184" y="384" width="5.4" height="12" rx="6" fill="#ffffff"/>
   <text x="842" y="395" text-anchor="end" class="percent">1%</text>
 </svg>
