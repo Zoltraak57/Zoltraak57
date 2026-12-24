@@ -63,6 +63,10 @@
 - **[McRae05-XBE-linux](https://github.com/Zoltraak57/McRae05-XBE-linux)**
   - Port Colin McRae untuk Linux.
   - *A Colin McRae port for Linux.*
+  
+- **[nfsu2-linux](https://github.com/Zoltraak57/nfsu2-linux)**
+  - Port Need For Speed Underground 2 untuk Linux.
+  - *A Need For Speed Underground 2 port for Linux.*
 ---
 
 ## Bahasa & alat / Languages & tools
