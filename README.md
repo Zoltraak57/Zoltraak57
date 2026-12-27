@@ -23,18 +23,18 @@
 </p>
 
 <p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Zoltraak57&bg_color=8B0000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&hide_border=true&include_all_commits=false&count_private=false" alt="Statistik GitHub / GitHub stats" width="48%">
+  <img src="https://streak-stats.demolab.com/?user=Zoltraak57&background=8B0000&ring=ffffff&fire=ffffff&stroke=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&card_width=450&card_height=195" alt="Streak kontribusi / Contribution streak" width="48%">
+  <br><br>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zoltraak57&bg_color=8B0000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Bahasa teratas / Top languages">
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg">
     <img src="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg" alt="Animasi snake game dari grafik kontribusi GitHub Zoltraak57 / Snake game animation from Zoltraak57's GitHub contribution grid" width="860">
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Zoltraak57&bg_color=8B0000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&hide_border=true&include_all_commits=false&count_private=false" alt="Statistik GitHub / GitHub stats" width="48%">
-  <img src="https://streak-stats.demolab.com/?user=Zoltraak57&background=8B0000&ring=ffffff&fire=ffffff&stroke=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&card_width=450&card_height=195" alt="Streak kontribusi / Contribution streak" width="48%">
-  <br><br>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zoltraak57&bg_color=8B0000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Bahasa teratas / Top languages">
 </p>
 
 ---
