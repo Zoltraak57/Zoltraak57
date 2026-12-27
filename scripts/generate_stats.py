@@ -223,8 +223,8 @@ def render_svg(login: str, stats: dict, languages: list[tuple[str, int]]) -> str
     lines.extend(
         [
             '  <line x1="40" y1="160" x2="840" y2="160" stroke="#7f1d1d" stroke-width="1"/>',
-            '  <text x="42" y="190" class="section">CONTRIBUTION STREAK</text>',
-            '  <line x1="440" y1="176" x2="440" y2="264" stroke="#7f1d1d" stroke-width="1"/>',
+            '  <text x="440" y="190" text-anchor="middle" class="section">CONTRIBUTION STREAK</text>',
+            '  <line x1="440" y1="202" x2="440" y2="264" stroke="#7f1d1d" stroke-width="1"/>',
             f'  <text x="220" y="238" text-anchor="middle" class="number">{stats["current_streak"]}<tspan class="unit" dx="4">days</tspan></text>',
             '  <text x="220" y="262" text-anchor="middle" class="caption">CURRENT STREAK</text>',
             f'  <text x="660" y="238" text-anchor="middle" class="number">{stats["longest_streak"]}<tspan class="unit" dx="4">days</tspan></text>',
