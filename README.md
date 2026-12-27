@@ -27,6 +27,14 @@
   <img src="assets/stats-card.svg" alt="Statistik GitHub Zoltraak57: bintang, repositori, pengikut, kontribusi, dan bahasa / GitHub stats: stars, repositories, followers, contributions, and languages" width="860">
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg" alt="Animasi snake game dari grafik kontribusi GitHub Zoltraak57 / Snake game animation from Zoltraak57's GitHub contribution grid" width="860">
+  </picture>
+</p>
+
 ---
 
 ## Proyek / Projects
