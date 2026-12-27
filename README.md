@@ -13,6 +13,14 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg" alt="Animasi snake game dari grafik kontribusi GitHub Zoltraak57 / Snake game animation from Zoltraak57's GitHub contribution grid" width="860">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/github/followers/Zoltraak57?label=Followers&logo=github" alt="Followers"></a>
   <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/github/stars/Zoltraak57?label=Stars&logo=github" alt="Stars"></a>
   <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/badge/License-Open%20Source-blue.svg" alt="Open Source"></a>
@@ -27,13 +35,6 @@
   <img src="assets/stats-card.svg" alt="Statistik GitHub Zoltraak57: bintang, repositori, pengikut, kontribusi, dan bahasa / GitHub stats: stars, repositories, followers, contributions, and languages" width="860">
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg" alt="Animasi snake game dari grafik kontribusi GitHub Zoltraak57 / Snake game animation from Zoltraak57's GitHub contribution grid" width="860">
-  </picture>
-</p>
 
 ---
 
