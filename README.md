@@ -70,6 +70,11 @@
   - Port Pro Evolution Soccer 5 untuk Linux.
   - *A Pro Evolution Soccer 5 port for Linux.*
 ---
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="github-snake.svg" />
+  <img alt="github-snake" src="github-snake.svg" />
+</picture>
 
 ## Bahasa & alat / Languages & tools
 
