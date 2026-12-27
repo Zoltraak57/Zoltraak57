@@ -13,6 +13,13 @@
 </p>
 
 <p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false" alt="Statistik GitHub / GitHub stats">
+  <img src="https://streak-stats.demolab.com/?user=Zoltraak57&theme=shadow_red&hide_border=true" alt="Streak kontribusi / Contribution streak">
+  <br>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Bahasa teratas / Top languages">
+</p>
+
+<p align="center">
   <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/github/followers/Zoltraak57?label=Followers&logo=github" alt="Followers"></a>
   <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/github/stars/Zoltraak57?label=Stars&logo=github" alt="Stars"></a>
 </p>
@@ -28,13 +35,6 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg">
     <img src="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg" alt="Animasi snake game dari grafik kontribusi GitHub Zoltraak57 / Snake game animation from Zoltraak57's GitHub contribution grid" width="860">
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false" alt="Statistik GitHub / GitHub stats">
-  <img src="https://streak-stats.demolab.com/?user=Zoltraak57&theme=shadow_red&hide_border=true" alt="Streak kontribusi / Contribution streak">
-  <br>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Bahasa teratas / Top languages">
 </p>
 
 ---
