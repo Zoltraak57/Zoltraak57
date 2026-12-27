@@ -5,16 +5,16 @@
 <h1 align="center">Zola Maulana</h1>
 
 <p align="center">
-  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/badge/Focus-Terminal%20%26%20Linux-blue.svg" alt="Focus"></a>
-  <a href="https://cachyos.org/"><img src="https://img.shields.io/badge/OS-CachyOS-1793D1.svg" alt="CachyOS"></a>
-  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/Code-POSIX%20sh%20%7C%20C%20%7C%20C%2B%2B-blue.svg" alt="Code"></a>
-  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
-  <a href="https://hyprland.org/"><img src="https://img.shields.io/badge/WM-Hyprland-58E1FF?logo=hyprland&logoColor=white" alt="Hyprland"></a>
+  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/badge/Focus-Terminal%20%26%20Linux-8B0000.svg" alt="Focus"></a>
+  <a href="https://cachyos.org/"><img src="https://img.shields.io/badge/OS-CachyOS-8B0000.svg" alt="CachyOS"></a>
+  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/Code-POSIX%20sh%20%7C%20C%20%7C%20C%2B%2B-8B0000.svg" alt="Code"></a>
+  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/PRs-welcome-8B0000.svg" alt="PRs welcome"></a>
+  <a href="https://hyprland.org/"><img src="https://img.shields.io/badge/WM-Hyprland-8B0000?logo=hyprland&logoColor=white" alt="Hyprland"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/github/followers/Zoltraak57?label=Followers&logo=github" alt="Followers"></a>
-  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/github/stars/Zoltraak57?label=Stars&logo=github" alt="Stars"></a>
+  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/github/followers/Zoltraak57?label=Followers&logo=github&color=8B0000" alt="Followers"></a>
+  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/github/stars/Zoltraak57?label=Stars&logo=github&color=8B0000" alt="Stars"></a>
 </p>
 
 <p align="center">
@@ -85,17 +85,17 @@
 ## Bahasa & alat / Languages & tools
 
 <p>
-  <img src="https://img.shields.io/badge/Shell-POSIX%20sh-blue?logo=gnubash&logoColor=white" alt="POSIX sh">
-  <img src="https://img.shields.io/badge/C-blue?logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/C%2B%2B-blue?logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Python-blue?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/QML-blue?logo=qt&logoColor=white" alt="QML">
-  <img src="https://img.shields.io/badge/CSS-blue?logo=css3&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/Shell-POSIX%20sh-8B0000?logo=gnubash&logoColor=white" alt="POSIX sh">
+  <img src="https://img.shields.io/badge/C-8B0000?logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/C%2B%2B-8B0000?logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Python-8B0000?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/QML-8B0000?logo=qt&logoColor=white" alt="QML">
+  <img src="https://img.shields.io/badge/CSS-8B0000?logo=css3&logoColor=white" alt="CSS">
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Build-CMake%20%7C%20Makefile-blue" alt="CMake | Makefile">
-  <img src="https://img.shields.io/badge/Config-JSONC-blue" alt="JSONC">
-  <img src="https://img.shields.io/badge/Desktop-Hyprland%20%7C%20Waybar-blue?logo=wayland&logoColor=white" alt="Hyprland | Waybar">
-  <img src="https://img.shields.io/badge/Tools-curl%20%7C%20fzf%20%7C%20mpv%20%7C%20ffmpeg-blue" alt="Tools">
+  <img src="https://img.shields.io/badge/Build-CMake%20%7C%20Makefile-8B0000" alt="CMake | Makefile">
+  <img src="https://img.shields.io/badge/Config-JSONC-8B0000" alt="JSONC">
+  <img src="https://img.shields.io/badge/Desktop-Hyprland%20%7C%20Waybar-8B0000?logo=wayland&logoColor=white" alt="Hyprland | Waybar">
+  <img src="https://img.shields.io/badge/Tools-curl%20%7C%20fzf%20%7C%20mpv%20%7C%20ffmpeg-8B0000" alt="Tools">
 </p>
