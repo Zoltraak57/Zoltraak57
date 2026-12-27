@@ -5,6 +5,11 @@
 <h1 align="center">Zola Maulana</h1>
 
 <p align="center">
+  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/github/followers/Zoltraak57?label=Followers&logo=github" alt="Followers"></a>
+  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/github/stars/Zoltraak57?label=Stars&logo=github" alt="Stars"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/badge/Focus-Terminal%20%26%20Linux-blue.svg" alt="Focus"></a>
   <a href="https://cachyos.org/"><img src="https://img.shields.io/badge/OS-CachyOS-1793D1.svg" alt="CachyOS"></a>
   <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/Code-POSIX%20sh%20%7C%20C%20%7C%20C%2B%2B-blue.svg" alt="Code"></a>
@@ -19,10 +24,6 @@
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Bahasa teratas / Top languages">
 </p>
 
-<p align="center">
-  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/github/followers/Zoltraak57?label=Followers&logo=github" alt="Followers"></a>
-  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/github/stars/Zoltraak57?label=Stars&logo=github" alt="Stars"></a>
-</p>
 
 <p align="center">
   Pelajar dari Indonesia. Aku membuat alat terminal untuk menonton anime dan film, merapikan desktop Linux, dan kadang port game lama.<br>
