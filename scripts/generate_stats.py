@@ -11,6 +11,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from datetime import date, timedelta
 from pathlib import Path
 
 API_URL = "https://api.github.com/graphql"
@@ -42,7 +43,15 @@ CONTRIBUTIONS_QUERY = """
 query($login: String!) {
   user(login: $login) {
     contributionsCollection {
-      contributionCalendar { totalContributions }
+      contributionCalendar {
+        totalContributions
+        weeks {
+          contributionDays {
+            date
+            contributionCount
+          }
+        }
+      }
     }
   }
 }
@@ -77,7 +86,7 @@ def request_json(token: str, query: str, login: str) -> dict:
     return body["data"]
 
 
-def fetch_contributions_from_html(login: str) -> int:
+def fetch_contributions_from_html(login: str) -> tuple[int, list[tuple[str, int]]]:
     url = f"https://github.com/users/{login}/contributions"
     request = urllib.request.Request(url, headers={"User-Agent": "Zoltraak57-profile-stats"})
     with urllib.request.urlopen(request, timeout=30) as response:
@@ -93,7 +102,53 @@ def fetch_contributions_from_html(login: str) -> int:
     number = re.search(r"[0-9][0-9,]*", text)
     if not number:
         raise RuntimeError("Could not parse the contribution total")
-    return int(number.group(0).replace(",", ""))
+    total = int(number.group(0).replace(",", ""))
+
+    tooltip_counts: dict[str, int] = {}
+    for tooltip_id, tooltip_text in re.findall(
+        r'<tool-tip[^>]*\bfor="([^"]+)"[^>]*>([^<]*)</tool-tip>', page
+    ):
+        count_match = re.search(r"([0-9][0-9,]*)\s+contributions?", tooltip_text)
+        tooltip_counts[tooltip_id] = (
+            int(count_match.group(1).replace(",", "")) if count_match else 0
+        )
+
+    days: list[tuple[str, int]] = []
+    for tag in re.findall(r"<td\b[^>]*>", page):
+        date_match = re.search(r'data-date="(\d{4}-\d{2}-\d{2})"', tag)
+        id_match = re.search(r'id="([^"]+)"', tag)
+        if date_match and id_match:
+            days.append((date_match.group(1), tooltip_counts.get(id_match.group(1), 0)))
+    if not days:
+        raise RuntimeError("Could not find contribution calendar days on the public profile page")
+    return total, days
+
+
+def calculate_streaks(days: list[tuple[str, int]]) -> tuple[int, int]:
+    ordered = sorted((date.fromisoformat(day), count) for day, count in days)
+    if not ordered:
+        return 0, 0
+
+    by_date = dict(ordered)
+    longest = 0
+    run = 0
+    previous: date | None = None
+    for day, count in ordered:
+        if count > 0:
+            run = run + 1 if previous is not None and (day - previous).days == 1 else 1
+            longest = max(longest, run)
+        else:
+            run = 0
+        previous = day
+
+    cursor = ordered[-1][0]
+    if by_date.get(cursor, 0) == 0:
+        cursor -= timedelta(days=1)
+    current = 0
+    while by_date.get(cursor, 0) > 0:
+        current += 1
+        cursor -= timedelta(days=1)
+    return current, longest
 
 
 def round_percentages(sizes: list[int]) -> list[int]:
@@ -117,7 +172,7 @@ def render_svg(login: str, stats: dict, languages: list[tuple[str, int]]) -> str
         percentages = [0]
         total_language_size = 0
 
-    height = 254 + (len(languages) - 1) * 42
+    height = 380 + (len(languages) - 1) * 42
     esc = lambda value: html.escape(str(value), quote=True)
 
     stat_items = [
@@ -129,7 +184,8 @@ def render_svg(login: str, stats: dict, languages: list[tuple[str, int]]) -> str
     centers = [110, 330, 550, 770]
     desc = (
         f"{login} GitHub statistics: {stats['stars']} stars, {stats['repos']} repositories, "
-        f"{stats['followers']} followers, {stats['contributions']} contributions in the last year. "
+        f"{stats['followers']} followers, {stats['contributions']} contributions in the last year, "
+        f"{stats['current_streak']} day current streak, {stats['longest_streak']} day longest streak. "
         "Top languages: "
         + ", ".join(f"{name} {percent}%" for (name, _), percent in zip(languages, percentages))
         + "."
@@ -147,6 +203,7 @@ def render_svg(login: str, stats: dict, languages: list[tuple[str, int]]) -> str
         "    .section { font-size: 11px; font-weight: 600; fill: #fecaca; letter-spacing: 2.2px; }",
         "    .lang { font-size: 14px; font-weight: 500; fill: #ffffff; }",
         "    .percent { font-size: 13px; font-weight: 500; fill: #fecaca; }",
+        "    .unit { font-size: 14px; font-weight: 600; fill: #fecaca; letter-spacing: 0; }",
         "    .icon { fill: #fecaca; }",
         "  </style>",
         f'  <rect x="1" y="1" width="878" height="{height - 2}" rx="18" fill="#991b1b" stroke="#b91c1c" stroke-width="1.5"/>',
@@ -166,14 +223,21 @@ def render_svg(login: str, stats: dict, languages: list[tuple[str, int]]) -> str
     lines.extend(
         [
             '  <line x1="40" y1="160" x2="840" y2="160" stroke="#7f1d1d" stroke-width="1"/>',
-            '  <text x="42" y="190" class="section">LANGUAGES</text>',
+            '  <text x="42" y="190" class="section">CONTRIBUTION STREAK</text>',
+            '  <line x1="440" y1="176" x2="440" y2="264" stroke="#7f1d1d" stroke-width="1"/>',
+            f'  <text x="220" y="238" text-anchor="middle" class="number">{stats["current_streak"]}<tspan class="unit" dx="4">days</tspan></text>',
+            '  <text x="220" y="262" text-anchor="middle" class="caption">CURRENT STREAK</text>',
+            f'  <text x="660" y="238" text-anchor="middle" class="number">{stats["longest_streak"]}<tspan class="unit" dx="4">days</tspan></text>',
+            '  <text x="660" y="262" text-anchor="middle" class="caption">LONGEST STREAK</text>',
+            '  <line x1="40" y1="286" x2="840" y2="286" stroke="#7f1d1d" stroke-width="1"/>',
+            '  <text x="42" y="316" class="section">LANGUAGES</text>',
         ]
     )
 
     bar_x = 184
     bar_width = 600
     for index, ((name, size), percent) in enumerate(zip(languages, percentages)):
-        center_y = 222 + index * 42
+        center_y = 348 + index * 42
         share = size / total_language_size if total_language_size else 0
         fill_width = min(bar_width, max(0.0, share * bar_width))
         if percent > 0 and fill_width < 3:
@@ -212,14 +276,22 @@ def main() -> int:
         "contributions": 0,
     }
 
+    days: list[tuple[str, int]] = []
     try:
         contribution_data = request_json(token, CONTRIBUTIONS_QUERY, login)
-        stats["contributions"] = contribution_data["user"]["contributionsCollection"][
-            "contributionCalendar"
-        ]["totalContributions"]
+        calendar = contribution_data["user"]["contributionsCollection"]["contributionCalendar"]
+        stats["contributions"] = calendar["totalContributions"]
+        days = [
+            (day["date"], day["contributionCount"])
+            for week in calendar["weeks"]
+            for day in week["contributionDays"]
+        ]
+        if not days:
+            raise RuntimeError("Contribution calendar returned no days")
     except (KeyError, TypeError, RuntimeError) as exc:
         print(f"GraphQL contributions failed ({exc}); using public profile page", file=sys.stderr)
-        stats["contributions"] = fetch_contributions_from_html(login)
+        stats["contributions"], days = fetch_contributions_from_html(login)
+    stats["current_streak"], stats["longest_streak"] = calculate_streaks(days)
 
     language_sizes: dict[str, int] = {}
     for repo in repositories["nodes"]:
@@ -236,7 +308,8 @@ def main() -> int:
         return 0
     OUTPUT.write_text(svg, encoding="utf-8")
     print(f"Wrote {OUTPUT} ({stats['stars']} stars, {stats['repos']} repos, "
-          f"{stats['followers']} followers, {stats['contributions']} contributions)")
+          f"{stats['followers']} followers, {stats['contributions']} contributions, "
+          f"{stats['current_streak']} day current streak, {stats['longest_streak']} day longest streak)")
     return 0
 
 
