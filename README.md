@@ -9,13 +9,12 @@
   <a href="https://cachyos.org/"><img src="https://img.shields.io/badge/OS-CachyOS-1793D1.svg" alt="CachyOS"></a>
   <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/Code-POSIX%20sh%20%7C%20C%20%7C%20C%2B%2B-blue.svg" alt="Code"></a>
   <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
-  <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black" />
+  <a href="https://hyprland.org/"><img src="https://img.shields.io/badge/WM-Hyprland-58E1FF?logo=hyprland&logoColor=white" alt="Hyprland"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/github/followers/Zoltraak57?label=Followers&logo=github" alt="Followers"></a>
   <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/github/stars/Zoltraak57?label=Stars&logo=github" alt="Stars"></a>
-  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/badge/License-Open%20Source-blue.svg" alt="Open Source"></a>
 </p>
 
 <p align="center">
@@ -32,12 +31,11 @@
 </p>
 
 <p align="center">
-![](https://github-readme-stats.shion.dev/api?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Zoltraak57&theme=shadow_red&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+  <img src="https://github-readme-stats.shion.dev/api?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false" alt="Statistik GitHub / GitHub stats">
+  <img src="https://streak-stats.demolab.com/?user=Zoltraak57&theme=shadow_red&hide_border=true" alt="Streak kontribusi / Contribution streak">
+  <br>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Bahasa teratas / Top languages">
 </p>
-
-
 
 ---
 
@@ -73,14 +71,15 @@
 ### Game
 
 - **[McRae05-XBE-linux](https://github.com/Zoltraak57/McRae05-XBE-linux)**
-  - Port Colin McRae untuk Linux.
-  - *A Colin McRae port for Linux.*
+  - Port Colin McRae Rally 2005 untuk Linux.
+  - *A Colin McRae Rally 2005 port for Linux.*
 - **[nfsu2-linux](https://github.com/Zoltraak57/nfsu2-linux)**
   - Port Need For Speed Underground 2 untuk Linux.
   - *A Need For Speed Underground 2 port for Linux.*
 - **[pes5-linux](https://github.com/Zoltraak57/pes5-linux)**
   - Port Pro Evolution Soccer 5 untuk Linux.
   - *A Pro Evolution Soccer 5 port for Linux.*
+
 ---
 
 ## Bahasa & alat / Languages & tools
