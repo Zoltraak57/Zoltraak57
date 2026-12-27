@@ -18,17 +18,17 @@
 </p>
 
 <p align="center">
+  Pelajar dari Indonesia. Aku membuat alat terminal untuk menonton anime dan film, merapikan desktop Linux, dan kadang port game lama.<br>
+  <i>Student from Indonesia. I build terminal tools for watching anime and films, tweak my Linux desktop, and occasionally port old games.</i>
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false" alt="Statistik GitHub / GitHub stats">
   <img src="https://streak-stats.demolab.com/?user=Zoltraak57&theme=shadow_red&hide_border=true" alt="Streak kontribusi / Contribution streak">
   <br>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zoltraak57&theme=shadow_red&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Bahasa teratas / Top languages">
 </p>
 
-
-<p align="center">
-  Pelajar dari Indonesia. Aku membuat alat terminal untuk menonton anime dan film, merapikan desktop Linux, dan kadang port game lama.<br>
-  <i>Student from Indonesia. I build terminal tools for watching anime and films, tweak my Linux desktop, and occasionally port old games.</i>
-</p>
 
 <p align="center">
   <picture>
