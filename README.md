@@ -13,11 +13,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/github/followers/Zoltraak57?label=Followers&logo=github&color=8B0000" alt="Followers"></a>
-  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/github/stars/Zoltraak57?label=Stars&logo=github&color=8B0000" alt="Stars"></a>
-</p>
-
-<p align="center">
   Pelajar dari Indonesia. Aku membuat alat terminal untuk menonton anime dan film, merapikan desktop Linux, dan kadang port game lama.<br>
   <i>Student from Indonesia. I build terminal tools for watching anime and films, tweak my Linux desktop, and occasionally port old games.</i>
 </p>
