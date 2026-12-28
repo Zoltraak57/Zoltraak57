@@ -1,4 +1,4 @@
-name: Update profile stats
+name: Update README stats
 
 on:
   schedule:
@@ -7,42 +7,43 @@ on:
   push:
     branches: [master]
     paths:
-      - "scripts/generate_stats.py"
       - ".github/workflows/stats.yml"
 
 permissions:
   contents: write
 
-concurrency:
-  group: profile-stats
-  cancel-in-progress: true
-
 jobs:
   stats:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: stats-organization/github-readme-stats-action@v2
         with:
-          python-version: "3.x"
+          card: stats
+          options: "username=Zoltraak57&bg_color=8B0000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&hide_border=true&include_all_commits=false&count_private=false"
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
 
-      - name: Generate stats panel
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_LOGIN: ${{ github.repository_owner }}
-        run: python3 scripts/generate_stats.py
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: "username=Zoltraak57&bg_color=8B0000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&hide_border=true&include_all_commits=false&count_private=false&layout=compact"
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
 
-      - name: Commit updated stats
+      - uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: "user=Zoltraak57&background=8B0000&ring=ffffff&fire=ffffff&stroke=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&card_width=450&card_height=195&disable_animations=true"
+          path: profile/streak.svg
+
+      - name: Commit cards
         run: |
-          if [ -z "$(git status --porcelain -- assets/stats-card.svg)" ]; then
-            echo "Stats are already up to date."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-card.svg
-          git commit -m "chore: update profile stats"
+          git add profile/*.svg
+          git commit -m "Update README stats" || exit 0
           git push
