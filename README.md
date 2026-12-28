@@ -13,21 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/github/followers/Zoltraak57?label=Followers&logo=github&color=8B0000&labelColor=8B0000" alt="Followers"></a>
-  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/github/stars/Zoltraak57?label=Stars&logo=github&color=8B0000&labelColor=8B0000" alt="Stars"></a>
-</p>
-
-<p align="center">
   Pelajar dari Indonesia. Aku membuat alat terminal untuk menonton anime dan film, merapikan desktop Linux, dan kadang port game lama.<br>
   <i>Student from Indonesia. I build terminal tools for watching anime and films, tweak my Linux desktop, and occasionally port old games.</i>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg" alt="Animasi snake game dari grafik kontribusi GitHub Zoltraak57 / Snake game animation from Zoltraak57's GitHub contribution grid" width="860">
-  </picture>
 </p>
 
 <p align="center">
@@ -35,6 +22,15 @@
   <img src="./profile/streak.svg" alt="Streak kontribusi / Contribution streak" width="48%">
   <br><br>
   <img src="./profile/top-langs.svg" alt="Bahasa teratas / Top languages">
+</p>
+
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg" alt="Animasi snake game dari grafik kontribusi GitHub Zoltraak57 / Snake game animation from Zoltraak57's GitHub contribution grid" width="860">
+  </picture>
 </p>
 
 ---
