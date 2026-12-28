@@ -5,11 +5,16 @@
 <h1 align="center">Zola Maulana</h1>
 
 <p align="center">
-  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/badge/Focus-Terminal%20%26%20Linux-8B0000.svg" alt="Focus"></a>
-  <a href="https://cachyos.org/"><img src="https://img.shields.io/badge/OS-CachyOS-8B0000.svg" alt="CachyOS"></a>
-  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/Code-POSIX%20sh%20%7C%20C%20%7C%20C%2B%2B-8B0000.svg" alt="Code"></a>
-  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/PRs-welcome-8B0000.svg" alt="PRs welcome"></a>
-  <a href="https://hyprland.org/"><img src="https://img.shields.io/badge/WM-Hyprland-8B0000?logo=hyprland&logoColor=white" alt="Hyprland"></a>
+  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/badge/Focus-Terminal%20%26%20Linux-8B0000.svg?labelColor=8B0000" alt="Focus"></a>
+  <a href="https://cachyos.org/"><img src="https://img.shields.io/badge/OS-CachyOS-8B0000.svg?labelColor=8B0000" alt="CachyOS"></a>
+  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/Code-POSIX%20sh%20%7C%20C%20%7C%20C%2B%2B-8B0000.svg?labelColor=8B0000" alt="Code"></a>
+  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/badge/PRs-welcome-8B0000.svg?labelColor=8B0000" alt="PRs welcome"></a>
+  <a href="https://hyprland.org/"><img src="https://img.shields.io/badge/WM-Hyprland-8B0000?logo=hyprland&logoColor=white&labelColor=8B0000" alt="Hyprland"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Zoltraak57"><img src="https://img.shields.io/github/followers/Zoltraak57?label=Followers&logo=github&color=8B0000&labelColor=8B0000" alt="Followers"></a>
+  <a href="https://github.com/Zoltraak57?tab=repositories"><img src="https://img.shields.io/github/stars/Zoltraak57?label=Stars&logo=github&color=8B0000&labelColor=8B0000" alt="Stars"></a>
 </p>
 
 <p align="center">
@@ -18,18 +23,18 @@
 </p>
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="Statistik GitHub / GitHub stats" width="48%">
-  <img src="./profile/streak.svg" alt="Streak kontribusi / Contribution streak" width="48%">
-  <br><br>
-  <img src="./profile/top-langs.svg" alt="Bahasa teratas / Top languages">
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg">
     <img src="https://raw.githubusercontent.com/Zoltraak57/Zoltraak57/output/github-contribution-grid-snake.svg" alt="Animasi snake game dari grafik kontribusi GitHub Zoltraak57 / Snake game animation from Zoltraak57's GitHub contribution grid" width="860">
   </picture>
+</p>
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="Statistik GitHub / GitHub stats" width="48%">
+  <img src="./profile/streak.svg" alt="Streak kontribusi / Contribution streak" width="48%">
+  <br><br>
+  <img src="./profile/top-langs.svg" alt="Bahasa teratas / Top languages">
 </p>
 
 ---
@@ -60,3 +65,4 @@
 | **[McRae05-XBE-linux](https://github.com/Zoltraak57/McRae05-XBE-linux)** | Port Colin McRae Rally 2005 untuk Linux.<br>*A Colin McRae Rally 2005 port for Linux.* |
 | **[nfsu2-linux](https://github.com/Zoltraak57/nfsu2-linux)** | Port Need For Speed Underground 2 untuk Linux.<br>*A Need For Speed Underground 2 port for Linux.* |
 | **[pes5-linux](https://github.com/Zoltraak57/pes5-linux)** | Port Pro Evolution Soccer 5 untuk Linux.<br>*A Pro Evolution Soccer 5 port for Linux.* |
+
