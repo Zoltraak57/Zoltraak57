@@ -62,23 +62,3 @@
 | **[McRae05-XBE-linux](https://github.com/Zoltraak57/McRae05-XBE-linux)** | Port Colin McRae Rally 2005 untuk Linux.<br>*A Colin McRae Rally 2005 port for Linux.* |
 | **[nfsu2-linux](https://github.com/Zoltraak57/nfsu2-linux)** | Port Need For Speed Underground 2 untuk Linux.<br>*A Need For Speed Underground 2 port for Linux.* |
 | **[pes5-linux](https://github.com/Zoltraak57/pes5-linux)** | Port Pro Evolution Soccer 5 untuk Linux.<br>*A Pro Evolution Soccer 5 port for Linux.* |
-
----
-
-## Bahasa & alat / Languages & tools
-
-<p>
-  <img src="https://img.shields.io/badge/Shell-POSIX%20sh-8B0000?logo=gnubash&logoColor=white" alt="POSIX sh">
-  <img src="https://img.shields.io/badge/C-8B0000?logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/C%2B%2B-8B0000?logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Python-8B0000?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/QML-8B0000?logo=qt&logoColor=white" alt="QML">
-  <img src="https://img.shields.io/badge/CSS-8B0000?logo=css3&logoColor=white" alt="CSS">
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Build-CMake%20%7C%20Makefile-8B0000" alt="CMake | Makefile">
-  <img src="https://img.shields.io/badge/Config-JSONC-8B0000" alt="JSONC">
-  <img src="https://img.shields.io/badge/Desktop-Hyprland%20%7C%20Waybar-8B0000?logo=wayland&logoColor=white" alt="Hyprland | Waybar">
-  <img src="https://img.shields.io/badge/Tools-curl%20%7C%20fzf%20%7C%20mpv%20%7C%20ffmpeg-8B0000" alt="Tools">
-</p>
