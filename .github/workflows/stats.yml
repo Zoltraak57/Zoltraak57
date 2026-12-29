@@ -12,12 +12,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-stats
+
 jobs:
   stats:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -46,4 +51,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
           git commit -m "Update README stats" || exit 0
+          git pull --rebase
           git push
